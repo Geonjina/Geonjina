@@ -1,4 +1,4 @@
-## Hi there 👋
+## 
 ![image alt](https://github.com/Geonjina/Geonjina/blob/c64c79fe35694a08159606e21459c86b668382e0/tgcf.jpg)
 <!--
 **Geonjina/Geonjina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
