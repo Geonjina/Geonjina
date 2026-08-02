@@ -2,7 +2,7 @@
 ![image alt](https://github.com/Geonjina/Geonjina/blob/c64c79fe35694a08159606e21459c86b668382e0/tgcf.jpg)
 <!--
 **Geonjina/Geonjina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-![image alt](https://github.com/Geonjina/Geonjina/blob/558d5520a1d440b276f62ecad35243fa99b64b48/abc.jpg)
+
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
